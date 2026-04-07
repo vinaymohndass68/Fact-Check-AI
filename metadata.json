@@ -1,0 +1,5 @@
+{
+  "name": "Fact-Check AI",
+  "description": "An AI-powered tool that analyzes articles from a given URL to determine if they are genuine or fake, providing a detailed reasoning for its verdict.",
+  "requestFramePermissions": []
+}
